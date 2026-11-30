@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Hola, soy [Tu Nombre o Alias] 👋</h1>
+  <h1>Hola, soy [Luciano] 👋</h1>
   <h3>Full-Stack Web Developer | Bot & Automation Engineer | Community Architect</h3>
   <p>Construyo herramientas de software, bots de alta disponibilidad, automatizaciones y arquitecturas web para comunidades digitales y creadores de contenido.</p>
 </div>
