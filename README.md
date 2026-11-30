@@ -41,12 +41,9 @@ Me especializo en el desarrollo de soluciones prácticas orientadas a la **autom
 
 ---
 
-### 📊 Estadísticas de GitHub
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=kurcof&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kurcof&layout=compact&langs_count=6&theme=tokyonight"/>
-</div>
+### Lenguajes principales en repositorios
+- **Python:** `discord-security-bot` y `multithread-api-monitor`
+- **HTML / CSS / JS:** `community-dashboard-ui`
 
 ---
 
