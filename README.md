@@ -13,7 +13,7 @@
 ---
 
 ### 🚀 Sobre Mí
-Me especializo en el desarrollo de soluciones prácticas orientadas a la **automatización, gestión de comunidades a gran escala y desarrollo web**. Tengo experiencia administrando, moderando y configurando infraestructuras para comunidades de más de **100,000 usuarios** y trabajando en proyectos técnicos junto a grandes creadores de contenido.
+Me especializo en el desarrollo de soluciones prácticas orientadas a la **automatización, gestión de comunidades a gran escala y desarrollo web**. Tengo experiencia administrando, moderando y configurando infraestructuras para comunidades de decenas y cientos de miles de usuarios, además de colaborar en proyectos técnicos con creadores de contenido.
 
 - 🛠️ **Desarrollo & Bots:** Creación de bots personalizados de seguridad, moderación avanzada, sistemas de tickets y paneles de control web.
 - ⚙️ **Scripting & Herramientas:** Automatización de tareas, manejo de APIs REST, multithreading y optimización de flujos de trabajo.
@@ -35,9 +35,9 @@ Me especializo en el desarrollo de soluciones prácticas orientadas a la **autom
 
 ### 📌 Proyectos Destacados (Portafolio)
 
-- **[🛡️ Sentinel-Discord-Bot](#)** — Bot de seguridad y moderación automatizada con sistema anti-raid, logs detallados y gestión de roles.
-- **[⚡ API-Task-Automator](#)** — Script multihilo en Python para automatizar peticiones HTTP periódicas con manejo de rate-limits y proxies.
-- **[📊 Community-Web-Dashboard](#)** — Panel web ligero para visualizar métricas de servidor, estado de servicios y configuración rápida.
+- **[🛡️ discord-security-bot](https://github.com/kurcof/discord-security-bot)** — Bot de seguridad y moderación automatizada con sistema anti-spam, lockdown de canales y limpieza rápida.
+- **[⚡ multithread-api-monitor](https://github.com/kurcof/multithread-api-monitor)** — Script multihilo en Python para monitorear endpoints, medir latencia y enviar alertas a Discord.
+- **[📊 community-dashboard-ui](https://github.com/kurcof/community-dashboard-ui)** — Panel web ligero para visualizar métricas de comunidad y controlar módulos de seguridad.
 
 ---
 
@@ -53,5 +53,5 @@ Me especializo en el desarrollo de soluciones prácticas orientadas a la **autom
 ### 📫 Contacto
 
 - **Discord:** `@kurcof`
-- **Twitter / X:** [@kurcof](https://twitter.com/@kurcof)
+- **Twitter / X:** [@kurcof](https://twitter.com/kurcof)
 - **Email:** kurcoff@gmail.com
