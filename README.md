@@ -52,6 +52,6 @@ Me especializo en el desarrollo de soluciones prácticas orientadas a la **autom
 
 ### 📫 Contacto
 
-- **Discord:** `tu_usuario_discord`
-- **Twitter / X:** [@tu_usuario](https://twitter.com/tu_usuario)
-- **Email:** tuemail@ejemplo.com
+- **Discord:** `@kurcof`
+- **Twitter / X:** [@tu_usuario](https://twitter.com/@kurcof)
+- **Email:** kurcoff@gmail.com
