@@ -1,3 +1,7 @@
+<p align="right">
+  <strong>🇪🇸 Español</strong> | <a href="./README.en.md">🇺🇸 English</a>
+</p>
+
 <div align="center">
   <h1>Hola, soy kurcof 👋</h1>
   <h3>Full-Stack Web Developer | Bot & Automation Engineer | Community Architect</h3>
