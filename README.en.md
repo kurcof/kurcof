@@ -17,12 +17,11 @@
 ---
 
 ### 🚀 About Me
-I specialize in developing practical solutions focused on **automation, large-scale community management, and web development**. I have experience administering, moderating, and configuring infrastructures for communities of tens and hundreds of thousands of users, in addition to collaborating on technical projects with content creators.
+Specialist in **IT Support, systems automation, and large-scale digital community architecture**. I have hands-on experience operating, securing, and scaling technical infrastructures for platforms serving tens and hundreds of thousands of active users, combining software development (Python / Web) with real-time incident resolution.
 
-- 🛠️ **Development & Bots:** Building custom security bots, advanced moderation, ticket systems, and web control panels.
-- ⚙️ **Scripting & Tools:** Task automation, REST API handling, multithreading, and workflow optimization.
-- 🌐 **Web Development:** Interactive dashboards, landing pages, and database-connected systems.
-- 🛡️ **Community Management & Ops:** Designing server structures, anti-raid security protocols, and managing staff teams.
+* **Featured Projects:** Web development for **SafeRazor** (an Argentine brand of electric shavers and personal care devices) and creation of **KODA**, an all-in-one bot to centralize and fully manage community operations, security, and moderation.
+* **High-Traffic Communities:** Technical support, moderation, security, and infrastructure configuration for creators such as **Spreen**, **Carreraaa**, **Frankaster**, projects linked to **ElRubius**, and the official community of musical artist **Luck Ra**.
+* **Core Areas:** Custom bots and ticket systems, REST API & multithreading automation, database-backed web apps/dashboards, and anti-raid protocols with staff management.
 
 ---
 
