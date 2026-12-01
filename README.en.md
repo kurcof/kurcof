@@ -17,17 +17,17 @@
 ---
 
 ### 🚀 About Me
-Specialist in **IT Support, systems automation, and large-scale digital community architecture**. I have hands-on experience operating, securing, and scaling technical infrastructures for platforms serving tens and hundreds of thousands of active users, combining software development (Python / Web) with real-time incident resolution.
+Specialist in **IT Support, systems automation, and large-scale digital community architecture**. I have hands-on experience operating, securing, and scaling technical infrastructure for platforms with tens and hundreds of thousands of concurrent users, combining software development (Python / Web) with real-time incident resolution.
 
-* **Featured Projects:** Web development for **SafeRazor** (an Argentine brand of electric shavers and personal care devices) and creation of **KODA**, an all-in-one bot to centralize and fully manage community operations, security, and moderation.
-* **High-Traffic Communities:** Technical support, moderation, security, and infrastructure configuration for creators such as **Spreen**, **Carreraaa**, **Frankaster**, projects linked to **ElRubius**, and the official community of musical artist **Luck Ra**.
-* **Core Areas:** Custom bots and ticket systems, REST API & multithreading automation, database-backed web apps/dashboards, and anti-raid protocols with staff management.
+- **Featured Projects:** Web development for **SafeRazor** (an Argentine electric shaver and personal care brand) and creation of **KODA**, an all-in-one bot to centrally and comprehensively manage a community's operations, security, and moderation.
+- **High-Traffic Communities:** Technical support, moderation, security, and infrastructure setup for creators such as **Spreen**, **Carreraaa**, **Frankaster**, projects linked to **ElRubius**, and the official community of musical artist **Luck Ra**.
+- **Core Areas:** Custom bots and ticket systems, REST API and multithreading automation, dashboards/web apps with databases, and anti-raid protocols with staff workflows.
 
 ---
 
 ### 💻 Tech Stack
 
-| Area | Technologies and Tools |
+| Area | Technologies & Tools |
 | :--- | :--- |
 | **Languages** | Python, JavaScript (ES6+), HTML5, CSS3, SQL |
 | **Bots & APIs** | `discord.py`, `discord.js`, REST APIs, Webhooks, OAuth2 |
@@ -38,14 +38,17 @@ Specialist in **IT Support, systems automation, and large-scale digital communit
 
 ### 📌 Featured Projects (Portfolio)
 
-- **[🛡️ discord-security-bot](https://github.com/kurcof/discord-security-bot)** — Security and automated moderation bot with an anti-spam system, channel lockdown, and fast message cleanup.
+- **[🛡️ discord-security-bot](https://github.com/kurcof/discord-security-bot)** — Security and automated moderation bot featuring anti-spam detection, channel lockdown, and quick message cleanup.
 - **[⚡ multithread-api-monitor](https://github.com/kurcof/multithread-api-monitor)** — Multithreaded Python script to monitor endpoints, measure latency, and send alerts to Discord.
 - **[📊 community-dashboard-ui](https://github.com/kurcof/community-dashboard-ui)** — Lightweight web dashboard to visualize community metrics and control security modules.
+- **[⚙️ task-scheduler-cli](https://github.com/kurcof/task-scheduler-cli)** — Python task automator with configurable intervals, failure retries, and execution logging.
+- **[🗄️ mod-audit-logger](https://github.com/kurcof/mod-audit-logger)** — Python and SQL utility to store, filter, and export moderation and audit logs.
+- **[🎫 staff-ticket-helper](https://github.com/kurcof/staff-ticket-helper)** — Support bot to manage inquiries, assign staff members, and track response times.
 
 ---
 
-### Main Languages in Repositories
-- **Python:** `discord-security-bot` and `multithread-api-monitor`
+### Primary Repository Languages
+- **Python:** `discord-security-bot`, `multithread-api-monitor`, `task-scheduler-cli`, `mod-audit-logger`, and `staff-ticket-helper`
 - **HTML / CSS / JS:** `community-dashboard-ui`
 
 ---
