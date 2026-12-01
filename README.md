@@ -17,7 +17,10 @@
 ---
 
 ### 🚀 Sobre Mí
-Me especializo en el desarrollo de soluciones prácticas orientadas a la **automatización, gestión de comunidades a gran escala y desarrollo web**. Tengo experiencia administrando, moderando y configurando infraestructuras para comunidades de decenas y cientos de miles de usuarios, además de colaborar en proyectos técnicos con creadores de contenido.
+Especialista en **IT Support, automatización de sistemas y arquitectura de comunidades digitales a gran escala**. Cuento con sólida experiencia operando, asegurando y escalando infraestructuras técnicas para plataformas de decenas y cientos de miles de usuarios simultáneos, combinando desarrollo de software (Python / Web) con resolución de incidencias en tiempo real.
+
+* **Desarrollo Web & Proyectos Destacados:** Participación en el desarrollo del sitio web de **SafeRazor** (marca argentina de máquinas de afeitar eléctricas y cuidado personal) y creación de **KODA**, un bot todo-en-uno diseñado para centralizar y administrar integralmente la operación, seguridad y moderación de una comunidad.
+* **Experiencia en Comunidades de Alto Tráfico:** Trayectoria colaborando en soporte técnico, moderación, seguridad y configuración de infraestructura para referentes como **Spreen**, **Carreraaa**, **Frankaster**, entornos vinculados a **ElRubius**, y la comunidad oficial del artista musical **Luck Ra**.
 
 - 🛠️ **Desarrollo & Bots:** Creación de bots personalizados de seguridad, moderación avanzada, sistemas de tickets y paneles de control web.
 - ⚙️ **Scripting & Herramientas:** Automatización de tareas, manejo de APIs REST, multithreading y optimización de flujos de trabajo.
