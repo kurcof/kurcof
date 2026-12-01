@@ -19,9 +19,9 @@
 ### 🚀 Sobre Mí
 Especialista en **IT Support, automatización de sistemas y arquitectura de comunidades digitales a gran escala**. Cuento con sólida experiencia operando, asegurando y escalando infraestructuras técnicas para plataformas de decenas y cientos de miles de usuarios simultáneos, combinando desarrollo de software (Python / Web) con resolución de incidencias en tiempo real.
 
-* **Proyectos Destacados:** Desarrollo web para **SafeRazor** (marca argentina de máquinas de afeitar eléctricas y cuidado personal) y creación de **KODA**, un bot todo-en-uno para centralizar y administrar integralmente la operación, seguridad y moderación de una comunidad.
-* **Comunidades de Alto Tráfico:** Soporte técnico, moderación, seguridad y configuración de infraestructura para referentes como **Spreen**, **Carreraaa**, **Frankaster**, proyectos vinculados a **ElRubius**, y la comunidad oficial del artista musical **Luck Ra**.
-* **Áreas de Especialidad:** Bots personalizados y sistemas de tickets, automatización con APIs REST y multithreading, dashboards/web apps con bases de datos, y protocolos anti-raid con gestión de staff.
+- **Proyectos Destacados:** Desarrollo web para **SafeRazor** (marca argentina de máquinas de afeitar eléctricas y cuidado personal) y creación de **KODA**, un bot todo-en-uno para centralizar y administrar integralmente la operación, seguridad y moderación de una comunidad.
+- **Comunidades de Alto Tráfico:** Soporte técnico, moderación, seguridad y configuración de infraestructura para referentes como **Spreen**, **Carreraaa**, **Frankaster**, proyectos vinculados a **ElRubius**, y la comunidad oficial del artista musical **Luck Ra**.
+- **Áreas de Especialidad:** Bots personalizados y sistemas de tickets, automatización con APIs REST y multithreading, dashboards/web apps con bases de datos, y protocolos anti-raid con gestión de staff.
 
 ---
 
@@ -41,11 +41,14 @@ Especialista en **IT Support, automatización de sistemas y arquitectura de comu
 - **[🛡️ discord-security-bot](https://github.com/kurcof/discord-security-bot)** — Bot de seguridad y moderación automatizada con sistema anti-spam, lockdown de canales y limpieza rápida.
 - **[⚡ multithread-api-monitor](https://github.com/kurcof/multithread-api-monitor)** — Script multihilo en Python para monitorear endpoints, medir latencia y enviar alertas a Discord.
 - **[📊 community-dashboard-ui](https://github.com/kurcof/community-dashboard-ui)** — Panel web ligero para visualizar métricas de comunidad y controlar módulos de seguridad.
+- **[⚙️ task-scheduler-cli](https://github.com/kurcof/task-scheduler-cli)** — Automatizador en Python con intervalos configurables, reintentos ante fallos y registro de ejecución.
+- **[🗄️ mod-audit-logger](https://github.com/kurcof/mod-audit-logger)** — Utilidad en Python y SQL para almacenar, filtrar y exportar historiales de moderación y auditoría.
+- **[🎫 staff-ticket-helper](https://github.com/kurcof/staff-ticket-helper)** — Bot de soporte para gestionar consultas, asignar responsables y registrar tiempos de respuesta.
 
 ---
 
 ### Lenguajes principales en repositorios
-- **Python:** `discord-security-bot` y `multithread-api-monitor`
+- **Python:** `discord-security-bot`, `multithread-api-monitor`, `task-scheduler-cli`, `mod-audit-logger` y `staff-ticket-helper`
 - **HTML / CSS / JS:** `community-dashboard-ui`
 
 ---
