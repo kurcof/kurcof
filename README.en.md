@@ -10,8 +10,8 @@
 
 <p align="center">
   <a href="https://discord.com"><img src="https://img.shields.io/badge/Discord-Community%20Architect-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/></a>
-  <img src="https://img.shields.io/badge/Python-Automation%20%26%20Bots-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/JavaScript-Web%20Dev-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <a href="#"><img src="https://img.shields.io/badge/Python-Automation%20%26%20Bots-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/></a>
+  <a href="#"><img src="https://img.shields.io/badge/JavaScript-Web%20Dev-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/></a>
 </p>
 
 ---
