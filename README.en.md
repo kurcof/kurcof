@@ -3,7 +3,7 @@
 </p>
 
 <div align="center">
-  <h1>Hi, I'm kurcof 👋</h1>
+  <h1>Hi, I'm Luciano 👋</h1>
   <h3>Full-Stack Web Developer | Bot & Automation Engineer | Community Architect</h3>
   <p>I build software tools, high-availability bots, automations, and web architectures for digital communities and content creators.</p>
 </div>
