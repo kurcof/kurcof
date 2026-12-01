@@ -22,10 +22,10 @@ Especialista en **IT Support, automatización de sistemas y arquitectura de comu
 * **Desarrollo Web & Proyectos Destacados:** Participación en el desarrollo del sitio web de **SafeRazor** (marca argentina de máquinas de afeitar eléctricas y cuidado personal) y creación de **KODA**, un bot todo-en-uno diseñado para centralizar y administrar integralmente la operación, seguridad y moderación de una comunidad.
 * **Experiencia en Comunidades de Alto Tráfico:** Trayectoria colaborando en soporte técnico, moderación, seguridad y configuración de infraestructura para referentes como **Spreen**, **Carreraaa**, **Frankaster**, entornos vinculados a **ElRubius**, y la comunidad oficial del artista musical **Luck Ra**.
 
-- 🛠️ **Desarrollo & Bots:** Creación de bots personalizados de seguridad, moderación avanzada, sistemas de tickets y paneles de control web.
-- ⚙️ **Scripting & Herramientas:** Automatización de tareas, manejo de APIs REST, multithreading y optimización de flujos de trabajo.
-- 🌐 **Desarrollo Web:** Dashboards interactivos, landing pages y sistemas conectados a bases de datos.
-- 🛡️ **Community Management & Ops:** Diseño de estructuras de servidores, protocolos de seguridad anti-raid y gestión de equipos de staff.
+ - 🛠️ **Desarrollo & Bots:** Creación de bots personalizados de seguridad, moderación avanzada, sistemas de tickets y paneles de control web.
+ - ⚙️ **Scripting & Herramientas:** Automatización de tareas, manejo de APIs REST, multithreading y optimización de flujos de trabajo.
+ - 🌐 **Desarrollo Web:** Dashboards interactivos, landing pages y sistemas conectados a bases de datos.
+ - 🛡️ **Community Management & Ops:** Diseño de estructuras de servidores, protocolos de seguridad anti-raid y gestión de equipos de staff.
 
 ---
 
