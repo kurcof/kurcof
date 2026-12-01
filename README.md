@@ -19,13 +19,9 @@
 ### 🚀 Sobre Mí
 Especialista en **IT Support, automatización de sistemas y arquitectura de comunidades digitales a gran escala**. Cuento con sólida experiencia operando, asegurando y escalando infraestructuras técnicas para plataformas de decenas y cientos de miles de usuarios simultáneos, combinando desarrollo de software (Python / Web) con resolución de incidencias en tiempo real.
 
-* **Desarrollo Web & Proyectos Destacados:** Participación en el desarrollo del sitio web de **SafeRazor** (marca argentina de máquinas de afeitar eléctricas y cuidado personal) y creación de **KODA**, un bot todo-en-uno diseñado para centralizar y administrar integralmente la operación, seguridad y moderación de una comunidad.
-* **Experiencia en Comunidades de Alto Tráfico:** Trayectoria colaborando en soporte técnico, moderación, seguridad y configuración de infraestructura para referentes como **Spreen**, **Carreraaa**, **Frankaster**, entornos vinculados a **ElRubius**, y la comunidad oficial del artista musical **Luck Ra**.
-
-- 🛠️ **Desarrollo & Bots:** Creación de bots personalizados de seguridad, moderación avanzada, sistemas de tickets y paneles de control web.
-- ⚙️ **Scripting & Herramientas:** Automatización de tareas, manejo de APIs REST, multithreading y optimización de flujos de trabajo.
-- 🌐 **Desarrollo Web:** Dashboards interactivos, landing pages y sistemas conectados a bases de datos.
-- 🛡️ **Community Management & Ops:** Diseño de estructuras de servidores, protocolos de seguridad anti-raid y gestión de equipos de staff.
+* **Proyectos Destacados:** Desarrollo web para **SafeRazor** (marca argentina de máquinas de afeitar eléctricas y cuidado personal) y creación de **KODA**, un bot todo-en-uno para centralizar y administrar integralmente la operación, seguridad y moderación de una comunidad.
+* **Comunidades de Alto Tráfico:** Soporte técnico, moderación, seguridad y configuración de infraestructura para referentes como **Spreen**, **Carreraaa**, **Frankaster**, proyectos vinculados a **ElRubius**, y la comunidad oficial del artista musical **Luck Ra**.
+* **Áreas de Especialidad:** Bots personalizados y sistemas de tickets, automatización con APIs REST y multithreading, dashboards/web apps con bases de datos, y protocolos anti-raid con gestión de staff.
 
 ---
 
